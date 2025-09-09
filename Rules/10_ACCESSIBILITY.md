@@ -1,0 +1,4 @@
+- Renk kontrastı WCAG AA.
+- Tüm etkileşimlerde klavye erişimi; :focus stilleri görünür.
+- Aria-label’ları anlamlı; ikon-only buton yoksa ekle.
+- Form alanları label’lı, hata mesajları belirgin.

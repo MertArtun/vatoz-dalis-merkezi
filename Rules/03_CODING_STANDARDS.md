@@ -1,0 +1,8 @@
+- TS strict, server-first (RSC) uygun yerlerde.
+- Dosya isimleri: kebab-case; componentler PascalCase.
+- UI componentleri: /src/components/ui/* (shadcn genişletmeleri) ve /src/components/site/*
+- Sayfa segmentleri: /src/app/(site)/route
+- Import sırası, alias: "@/components", "@/lib", "@/styles", "@/config"
+- Zustand veya server actions; global state minimal.
+- Responsiveness: mobile-first; min 320px, major breakpoints: 640/768/1024/1280
+- Test: vitest + testing-library (kritik bileşenler)

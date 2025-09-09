@@ -1,0 +1,9 @@
+- Next.js 14+ (app router), TypeScript
+- TailwindCSS + PostCSS
+- shadcn/ui (button, card, badge, accordion, dialog, sheet)
+- lucide-react (ikonlar)
+- Framer Motion (mikro animasyonlar)
+- Recharts (gerekirse)
+- next-seo veya el yapımı metadata
+- ESLint + Prettier + Husky (pre-commit)
+- Vercel deploy (önerilen)

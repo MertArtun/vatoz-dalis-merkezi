@@ -1,0 +1,4 @@
+- next/image her yerde; boyut ve priority ayarlı.
+- Fontları self-host (subset).
+- Kod bölme: sayfa-bazlı import; büyük lib’ler dinamik.
+- Lighthouse hedefleri: PWA gerekmez; Perf 90+, Acc 95+.

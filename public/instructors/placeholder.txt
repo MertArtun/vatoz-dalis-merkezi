@@ -1,0 +1,8 @@
+# Eğitmen Fotoğrafları
+
+Bu klasöre eğitmen fotoğrafları eklenecek:
+
+- ekrem-birol.jpg (450x450px önerilen)
+- baris-karakas.jpg (450x450px önerilen)
+
+Fotoğraflar yüksek kaliteli, profesyonel ve dalış temasına uygun olmalıdır.

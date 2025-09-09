@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="causticGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1FBAD6;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#0C3B5E;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#1FBAD6;stop-opacity:0.2" />
+    </linearGradient>
+    <linearGradient id="causticGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1FBAD6;stop-opacity:0.2" />
+      <stop offset="50%" style="stop-color:#0C3B5E;stop-opacity:0.05" />
+      <stop offset="100%" style="stop-color:#1FBAD6;stop-opacity:0.15" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Caustic light patterns -->
+  <g opacity="0.6">
+    <ellipse cx="400" cy="200" rx="150" ry="80" fill="url(#causticGrad1)" transform="rotate(15 400 200)">
+      <animateTransform attributeName="transform" type="rotate" 
+        values="15 400 200;25 400 200;15 400 200" dur="8s" repeatCount="indefinite"/>
+    </ellipse>
+    
+    <ellipse cx="800" cy="400" rx="200" ry="100" fill="url(#causticGrad2)" transform="rotate(-10 800 400)">
+      <animateTransform attributeName="transform" type="rotate" 
+        values="-10 800 400;5 800 400;-10 800 400" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    
+    <ellipse cx="1200" cy="300" rx="120" ry="60" fill="url(#causticGrad1)" transform="rotate(20 1200 300)">
+      <animateTransform attributeName="transform" type="rotate" 
+        values="20 1200 300;-5 1200 300;20 1200 300" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+    
+    <ellipse cx="600" cy="600" rx="180" ry="90" fill="url(#causticGrad2)" transform="rotate(-15 600 600)">
+      <animateTransform attributeName="transform" type="rotate" 
+        values="-15 600 600;10 600 600;-15 600 600" dur="9s" repeatCount="indefinite"/>
+    </ellipse>
+    
+    <ellipse cx="1400" cy="500" rx="160" ry="75" fill="url(#causticGrad1)" transform="rotate(25 1400 500)">
+      <animateTransform attributeName="transform" type="rotate" 
+        values="25 1400 500;-10 1400 500;25 1400 500" dur="11s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+</svg>

@@ -1,0 +1,310 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 210 75% 21%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 189 69% 47%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 8 76% 69%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 210 75% 21%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 84% 4.9%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .container {
+    @apply mx-auto px-4 max-w-6xl;
+  }
+
+  /* Enhanced button animations */
+  .btn-enhanced {
+    @apply transition-all duration-250 ease-out;
+    @apply hover:shadow-button-hover hover:-translate-y-0.5;
+    @apply active:shadow-button-active active:translate-y-0;
+    @apply focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+  }
+
+  /* Enhanced card animations */
+  .card-enhanced {
+    @apply transition-all duration-250 ease-out;
+    @apply hover:shadow-card-dark hover:-translate-y-1;
+    @apply dark:shadow-card-dark;
+  }
+
+  /* Wave animation for section dividers */
+  .wave-divider {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .wave-divider::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(31, 186, 214, 0.1),
+      transparent
+    );
+    animation: wave 3s ease-in-out infinite;
+  }
+
+  /* Custom scrollbar */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-muted;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    @apply bg-accent;
+  }
+
+  /* Fade-in animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+  }
+
+  .animation-delay-300 {
+    animation-delay: 0.3s;
+    opacity: 0;
+  }
+
+  /* Underwater Animations */
+  @keyframes floatUp1 {
+    0% { 
+      transform: translateY(100vh) scale(0.5);
+      opacity: 0;
+    }
+    10% { opacity: 0.8; }
+    90% { opacity: 0.8; }
+    100% { 
+      transform: translateY(-20vh) scale(1.2);
+      opacity: 0;
+    }
+  }
+
+  @keyframes floatUp2 {
+    0% { 
+      transform: translateY(100vh) scale(0.3);
+      opacity: 0;
+    }
+    15% { opacity: 0.6; }
+    85% { opacity: 0.6; }
+    100% { 
+      transform: translateY(-30vh) scale(1.5);
+      opacity: 0;
+    }
+  }
+
+  @keyframes floatUp3 {
+    0% { 
+      transform: translateY(100vh) scale(0.7);
+      opacity: 0;
+    }
+    20% { opacity: 0.9; }
+    80% { opacity: 0.9; }
+    100% { 
+      transform: translateY(-25vh) scale(1.3);
+      opacity: 0;
+    }
+  }
+
+  @keyframes swimRight {
+    0% { 
+      transform: translateX(-100px);
+      opacity: 0;
+    }
+    10% { opacity: 0.3; }
+    90% { opacity: 0.3; }
+    100% { 
+      transform: translateX(calc(100vw + 100px));
+      opacity: 0;
+    }
+  }
+
+  @keyframes swimLeft {
+    0% { 
+      transform: translateX(calc(100vw + 100px)) scaleX(-1);
+      opacity: 0;
+    }
+    10% { opacity: 0.25; }
+    90% { opacity: 0.25; }
+    100% { 
+      transform: translateX(-100px) scaleX(-1);
+      opacity: 0;
+    }
+  }
+
+  @keyframes oceanWave {
+    0%, 100% { 
+      transform: translateY(0) rotate(0deg);
+    }
+    25% { 
+      transform: translateY(-5px) rotate(1deg);
+    }
+    50% { 
+      transform: translateY(-2px) rotate(0deg);
+    }
+    75% { 
+      transform: translateY(-8px) rotate(-1deg);
+    }
+  }
+
+  @keyframes depthGauge {
+    0% { width: 0%; }
+    50% { width: 30%; }
+    100% { width: 15%; }
+  }
+
+  @keyframes lightRay {
+    0%, 100% { 
+      opacity: 0.1;
+      transform: translateY(0) rotate(var(--rotation, 0deg));
+    }
+    50% { 
+      opacity: 0.6;
+      transform: translateY(-10px) rotate(var(--rotation, 0deg));
+    }
+  }
+
+  @keyframes wave {
+    0%, 100% {
+      transform: translateY(0) scaleX(1);
+    }
+    33% {
+      transform: translateY(-5px) scaleX(1.02);
+    }
+    66% {
+      transform: translateY(-2px) scaleX(0.98);
+    }
+  }
+
+  @keyframes sparkle {
+    0%, 100% {
+      opacity: 0;
+      transform: scale(0);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .animate-float-up-1 {
+    animation: floatUp1 infinite linear;
+  }
+
+  .animate-float-up-2 {
+    animation: floatUp2 infinite linear;
+  }
+
+  .animate-float-up-3 {
+    animation: floatUp3 infinite linear;
+  }
+
+  .animate-swim-right {
+    animation: swimRight 25s infinite linear;
+  }
+
+  .animate-swim-left {
+    animation: swimLeft 30s infinite linear;
+    animation-delay: 5s;
+  }
+
+  .animate-ocean-wave {
+    animation: oceanWave 4s ease-in-out infinite;
+  }
+
+  .animate-depth-gauge {
+    animation: depthGauge 8s ease-in-out infinite;
+  }
+
+  .animate-wave {
+    animation: wave 4s ease-in-out infinite;
+  }
+
+  .animate-sparkle {
+    animation: sparkle 2s ease-in-out infinite;
+  }
+}

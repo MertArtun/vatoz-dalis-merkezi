@@ -1,0 +1,3 @@
+# This is a placeholder for caustics-underwater.mp4
+# In production, this would be a low-bitrate underwater video with caustics
+# For development, the Hero component will fallback to the gradient background
