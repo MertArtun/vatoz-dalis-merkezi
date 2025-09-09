@@ -18,8 +18,30 @@ import {
   Calendar
 } from "lucide-react"
 
+// Instructor type definition
+interface Instructor {
+  name: string
+  title: string
+  role: string
+  certifications: string[]
+  experience: string
+  specialties: string[]
+  languages: string[]
+  phone: string
+  email: string
+  image?: string
+  featured?: boolean
+  bio: string
+  fullBio: string
+  achievements: string[]
+  courses: string[]
+  specialtyDetails?: Record<string, string>
+  availability?: Record<string, string> | Array<{day: string, hours: string}>
+  philosophy?: string
+}
+
 // Eğitmen verilerini burada tanımlayalım (ileride API'dan gelecek)
-const instructors = {
+const instructors: Record<string, Instructor> = {
   "ekrem-birol": {
     name: "Ekrem Birol",
     title: "Baş Eğitmen",
@@ -30,6 +52,7 @@ const instructors = {
     languages: ["Türkçe", "İngilizce"],
     phone: "+90 532 261 56 56",
     email: "ekrem.birol@hotmail.com",
+    image: "/instructors/ekrem-birol.jpg",
     featured: true,
     bio: "15 yılı aşkın deneyimi ile dalış eğitimi alanında uzman. CMAS ve PADI sertifikasyonları ile yüzlerce dalıcıyı eğitmiştir.",
     fullBio: "Dalış dünyasında 15 yılı aşkın deneyime sahip Ekrem Birol, Vatoz Dalış Merkezi'nin kurucusu ve baş eğitmenidir. CMAS 3 Yıldız Eğitmen ve PADI Master Instructor sertifikalarına sahiptir.",
@@ -64,6 +87,7 @@ const instructors = {
     languages: ["Türkçe", "İngilizce"],
     phone: "+90 532 261 56 56",
     email: "info@vatoz-dalis-merkezi.com",
+    image: "/instructors/baris-karakas.jpg",
     featured: true,
     bio: "8 yıllık deneyimi ile özellikle başlangıç seviyesi dalıcıların eğitiminde uzman. Sabırlı ve anlayışlı yaklaşımı ile tanınır.",
     fullBio: "8 yıllık dalış deneyimine sahip Barış Karakaş, özellikle başlangıç seviyesi dalıcıların eğitiminde uzmanlaşmıştır. CMAS 3 Yıldız Eğitmen sertifikasına sahip olup, sabırlı ve sistematik eğitim yaklaşımı ile dalıcılardan büyük takdir görür.",
